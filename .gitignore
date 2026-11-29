@@ -1,0 +1,13 @@
+# Datos pesados: se regeneran ejecutando python main.py
+data/raw/
+data/bronze/
+data/silver/
+data/gold/*
+# Excepción: los reportes sí se entregan
+!data/gold/reportes/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
